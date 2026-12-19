@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ferret</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <section id="login" class="login" hidden>
+    <img src="../logo.svg" alt="Ferret" class="logo-big" width="190" height="44">
+    <form id="login-form" class="card">
+      <h1>Sign in</h1>
+      <p id="login-lead" class="quiet">Enter the dashboard password.</p>
+      <label>Password <input id="login-password" type="password" autocomplete="current-password" required></label>
+      <p id="login-error" class="error" hidden></p>
+      <button class="btn primary">Sign in</button>
+    </form>
+  </section>
+
+  <div id="dash" hidden>
+    <header class="top">
+      <img src="../logo.svg" alt="Ferret" class="logo" width="121" height="28">
+      <nav id="tabs" aria-label="Dashboard">
+        <a href="#findings" data-tab="findings">Findings <span id="open-count" class="pill" hidden></span></a>
+        <a href="#products" data-tab="products">Products</a>
+        <a href="#brand" data-tab="brand">Brand</a>
+        <a href="#settings" data-tab="settings">Settings</a>
+      </nav>
+      <div class="scan-box">
+        <span id="scan-step" class="mute" aria-live="polite"></span>
+        <button id="scan" class="btn primary">Scan now</button>
+        <button id="logout" class="btn small" hidden>Sign out</button>
+      </div>
+    </header>
+    <p id="demo-note" class="banner" hidden>This is a demo with a made-up skincare brand and made-up copycat stores. Nothing here is saved, and nothing is searched. <a href="https://github.com/amancollective/ferret#install-it">Install Ferret</a> to watch for copies of your own products.</p>
+    <p id="setup-note" class="banner warn" hidden></p>
+    <p id="photo-note" class="banner warn" hidden>Photo matching is off because ffmpeg isn't installed on the server. Ferret still searches by your product names and words. The Docker image has ffmpeg.</p>
+
+    <main>
+      <section id="findings" class="tab" hidden>
+        <div class="intro split">
+          <div><h1>Findings</h1><p class="quiet" id="findings-lead">Pages that look like they copy your products. Check each one yourself before you act: a match is a lead, not proof.</p></div>
+          <div class="row"><select id="filter" aria-label="Show"><option value="open">Still to deal with</option><option value="likely">Likely copies only</option><option value="all">Everything</option></select><a id="csv" class="btn" href="../api/findings.csv">Download as a spreadsheet</a></div>
+        </div>
+        <div id="list" class="list"></div>
+        <div class="card"><h2>Recent scans</h2><div id="scans" class="scans"></div></div>
+      </section>
+
+      <section id="products" class="tab" hidden>
+        <div class="intro"><h1>Products</h1><p class="quiet">The products to watch. A photo lets Ferret spot stores using your pictures, even resized, recoloured or flipped. A sentence from your description finds stores that copied your words.</p></div>
+        <div class="two">
+          <form id="product-form" class="card form">
+            <h2 id="product-form-title">Add a product</h2>
+            <input type="hidden" name="id">
+            <label>Name <span class="hint">As it appears on your store, like Vitamin C Serum.</span><input name="name" maxlength="100" required></label>
+            <label>A sentence from its description <span class="hint">Something unusual that a copycat would paste, not a common phrase. At least a few words.</span><textarea name="phrase" rows="2" maxlength="200"></textarea></label>
+            <label>Its page on your store <span class="hint">Used in notices as the original.</span><input name="url" type="url" placeholder="https://"></label>
+            <label>Main photo <span class="hint">The photo copycats are most likely to take. JPEG, PNG or WebP.</span><input name="photo" type="file" accept="image/jpeg,image/png,image/webp,image/gif"></label>
+            <p class="error" id="product-error" hidden></p>
+            <div class="row"><button class="btn primary">Save product</button><button type="button" id="product-cancel" class="btn" hidden>Cancel</button></div>
+          </form>
+          <div id="product-list" class="product-list"></div>
+        </div>
+      </section>
+
+      <section id="brand" class="tab" hidden>
+        <div class="intro"><h1>Brand</h1><p class="quiet">Who you are, so Ferret can leave your own sites out, look for your name, and fill in notices.</p></div>
+        <form id="brand-form" class="card form wide">
+          <div class="two">
+            <label>Brand name <input name="name" maxlength="80" placeholder="Glow Lab"></label>
+            <label>Trademark registration number <span class="hint">If you have one. Used in trademark notices.</span><input name="trademark" maxlength="60"></label>
+          </div>
+          <label>Your own websites <span class="hint">One per line, like glowlab.com. Ferret never reports these, and checks for look-alikes of them.</span><textarea name="domains" rows="3"></textarea></label>
+          <label>Sentences from your website <span class="hint">One per line. Distinctive lines a copycat would paste: your tagline, a product promise.</span><textarea name="phrases" rows="3"></textarea></label>
+          <label>Sites to ignore <span class="hint">One per line: your real stockists, marketplaces where you sell, press that writes about you.</span><textarea name="excludes" rows="3"></textarea></label>
+          <h2>Your details for notices</h2>
+          <p class="hint">Filled into the notices Ferret drafts. They stay on your server.</p>
+          <div class="two">
+            <label>Name <input name="c-name" maxlength="200"></label>
+            <label>Email <input name="c-email" type="email" maxlength="200"></label>
+            <label>Postal address <input name="c-address" maxlength="200"></label>
+            <label>Phone <input name="c-phone" maxlength="200"></label>
+          </div>
+          <p class="error" id="brand-error" hidden></p>
+          <div class="row"><button class="btn primary">Save</button></div>
+        </form>
+      </section>
+
+      <section id="settings" class="tab" hidden>
+        <div class="intro"><h1>Settings</h1></div>
+        <form id="settings-form" class="card form wide">
+          <h2>Search</h2>
+          <p class="hint">Ferret searches the web with your own key from Brave Search or SerpApi (which gives Google results). Check their sites for plans and prices. Each scan uses up to 12 searches.</p>
+          <div class="two">
+            <label>Search service <select name="service"><option value="brave">Brave Search API</option><option value="serpapi">SerpApi (Google results)</option></select></label>
+            <label>API key <span class="hint" id="key-hint"></span><input name="key" type="password" autocomplete="off" spellcheck="false"></label>
+            <label>Searches allowed each month <span class="hint">Ferret stops at this number, so you're never surprised by a bill.</span><input name="monthlySearches" type="number" min="0" max="100000" step="1"></label>
+            <label>Scan by itself <select name="schedule"><option value="weekly">Every week</option><option value="daily">Every day</option><option value="off">Only when I press Scan now</option></select></label>
+          </div>
+          <p class="mute" id="usage"></p>
+          <h2>Alerts</h2>
+          <label>Alert webhook <span class="hint">Optional. A Slack, Teams or Discord incoming webhook (Discord: add /slack to the end). Ferret posts there when a scan finds new likely copies.</span><input name="alertUrl" type="url" placeholder="https://hooks.slack.com/services/..."></label>
+          <p class="error" id="settings-error" hidden></p>
+          <div class="row"><button class="btn primary">Save settings</button></div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="notice" class="notice">
+    <form method="dialog" class="notice-head"><h2>Prepare a notice</h2><button class="btn small" aria-label="Close">Close</button></form>
+    <p class="quiet">Ferret drafts the notice and finds who to send it to. <b>Ferret never sends anything.</b> Read it, correct it, sign it, and send it yourself. If you're not sure the page infringes, ask a lawyer first: a wrong notice can come back on you.</p>
+    <div class="row"><label class="inline"><input type="radio" name="kind" value="copyright" checked> Copyright (your photos and words)</label><label class="inline"><input type="radio" name="kind" value="trademark"> Trademark (your brand name)</label></div>
+    <div id="notice-where" class="where"></div>
+    <label>The notice <textarea id="notice-text" rows="16" class="mono"></textarea></label>
+    <div class="row"><button type="button" id="notice-copy" class="btn primary">Copy the notice</button><button type="button" id="notice-sent" class="btn">I've sent it</button></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

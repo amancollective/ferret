@@ -1,0 +1,34 @@
+{
+  "name": "ferret",
+  "version": "1.0.0",
+  "description": "Find the stores selling with your photos. Ferret searches the web for copycat stores using your product photos, names and words, with your own search API key, and prepares the takedown notices for you to check and send. You host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/ferret",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/ferret.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/ferret/issues"
+  },
+  "keywords": [
+    "brand-protection",
+    "copycat",
+    "counterfeit",
+    "takedown",
+    "dmca",
+    "shopify",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

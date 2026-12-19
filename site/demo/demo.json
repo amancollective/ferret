@@ -1,0 +1,294 @@
+{
+ "brand": {
+  "name": "Glow Lab",
+  "domains": [
+   "glowlab.example"
+  ],
+  "phrases": [
+   "Wakes up tired skin by morning, without the sting.",
+   "Small-batch skincare made in Leeds."
+  ],
+  "excludes": [
+   "cult-beauty.example"
+  ],
+  "trademark": "UK00003123456",
+  "contact": {
+   "name": "Priya Shah",
+   "email": "legal@glowlab.example",
+   "address": "12 Mill Street, Leeds LS1 4AB",
+   "phone": ""
+  }
+ },
+ "products": [
+  {
+   "id": "a1b2c3d4e5f6",
+   "name": "Vitamin C Serum",
+   "phrase": "A bright, weightless serum with 15% vitamin C",
+   "url": "https://glowlab.example/products/vitamin-c-serum",
+   "photo": {
+    "at": "2027-03-01T09:00:00Z"
+   },
+   "demoPhoto": "serum.svg"
+  },
+  {
+   "id": "b2c3d4e5f6a1",
+   "name": "Barrier Repair Cream",
+   "phrase": "Ceramides and oat for skin that feels tight by lunchtime",
+   "url": "https://glowlab.example/products/barrier-cream",
+   "photo": {
+    "at": "2027-03-01T09:00:00Z"
+   },
+   "demoPhoto": "cream.svg"
+  },
+  {
+   "id": "c3d4e5f6a1b2",
+   "name": "Rose Hydrating Mist",
+   "phrase": "",
+   "url": "https://glowlab.example/products/rose-mist",
+   "photo": {
+    "at": "2027-03-01T09:00:00Z"
+   },
+   "demoPhoto": "mist.svg"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f00000000001",
+   "url": "https://glowlab-outlet.example/products/vitamin-c-serum",
+   "domain": "glowlab-outlet.example",
+   "title": "Glow Lab Vitamin C Serum | 70% OFF Today Only",
+   "score": 100,
+   "level": "likely",
+   "reasons": [
+    "Uses your photo of Vitamin C Serum (97% match)",
+    "The address looks like yours",
+    "Your brand name is in the page title",
+    "Copies your words: \"A bright, weightless serum with 15% vitamin C\"",
+    "Your product name is in the title: Vitamin C Serum",
+    "Sells online, prices like $14.99"
+   ],
+   "photo": {
+    "productId": "a1b2c3d4e5f6",
+    "product": "Vitamin C Serum",
+    "similarity": 0.97
+   },
+   "platform": "Shopify",
+   "marketplace": false,
+   "price": "$14.99",
+   "status": "new",
+   "notes": "",
+   "firstSeen": "2027-03-29T06:00:00Z",
+   "lastSeen": "2027-04-05T06:00:00Z",
+   "evidence": {
+    "sha256": "demo",
+    "at": "2027-04-05T06:00:00Z"
+   },
+   "advice": "This store runs on Shopify. Shopify takes intellectual property complaints through its own online form; search \"Shopify report intellectual property\" to find it, and paste in the notice below."
+  },
+  {
+   "id": "f00000000002",
+   "url": "https://beautydealz.example/item/barrier-cream-ceramide",
+   "domain": "beautydealz.example",
+   "title": "Ceramide Barrier Cream 50ml",
+   "score": 70,
+   "level": "likely",
+   "reasons": [
+    "Uses your photo of Barrier Repair Cream (91% match)",
+    "Sells online, prices like £6.50"
+   ],
+   "photo": {
+    "productId": "b2c3d4e5f6a1",
+    "product": "Barrier Repair Cream",
+    "similarity": 0.91
+   },
+   "platform": "WooCommerce",
+   "marketplace": false,
+   "price": "£6.50",
+   "status": "reviewing",
+   "notes": "",
+   "firstSeen": "2027-03-29T06:00:00Z",
+   "lastSeen": "2027-04-05T06:00:00Z",
+   "evidence": {
+    "sha256": "demo",
+    "at": "2027-04-05T06:00:00Z"
+   },
+   "advice": "This store runs on WooCommerce, which the store hosts itself. Send the notice to the hosting company below."
+  },
+  {
+   "id": "f00000000003",
+   "url": "https://shop.rosydew.example/mist",
+   "domain": "shop.rosydew.example",
+   "title": "Rosy Dew Hydrating Mist",
+   "score": 40,
+   "level": "possible",
+   "reasons": [
+    "Copies your words: \"Wakes up tired skin by morning, without the sting.\"",
+    "Sells online, prices like $11"
+   ],
+   "photo": null,
+   "platform": "",
+   "marketplace": false,
+   "price": "$11",
+   "status": "new",
+   "notes": "",
+   "firstSeen": "2027-03-29T06:00:00Z",
+   "lastSeen": "2027-04-05T06:00:00Z",
+   "evidence": {
+    "sha256": "demo",
+    "at": "2027-04-05T06:00:00Z"
+   }
+  },
+  {
+   "id": "f00000000004",
+   "url": "https://marketplace.example/listing/88213",
+   "domain": "marketplace.example",
+   "title": "GLOW LAB Serum Vitamin C ORIGINAL authentic",
+   "score": 35,
+   "level": "possible",
+   "reasons": [
+    "Your brand name is in the page title",
+    "Your product name is in the title: Vitamin C Serum",
+    "Sells online, prices like $9.99"
+   ],
+   "photo": null,
+   "platform": "",
+   "marketplace": false,
+   "price": "$9.99",
+   "status": "notice-sent",
+   "notes": "Reported through the marketplace form on 2 April.",
+   "firstSeen": "2027-03-29T06:00:00Z",
+   "lastSeen": "2027-04-05T06:00:00Z",
+   "evidence": {
+    "sha256": "demo",
+    "at": "2027-04-05T06:00:00Z"
+   },
+   "advice": ""
+  },
+  {
+   "id": "f00000000005",
+   "url": "https://myskincarediary.example/2027/03/glow-lab-review",
+   "domain": "myskincarediary.example",
+   "title": "Glow Lab review: three weeks in",
+   "score": 30,
+   "level": "possible",
+   "reasons": [
+    "Your brand name is in the page title",
+    "Your product name is in the title: Vitamin C Serum"
+   ],
+   "photo": null,
+   "platform": "",
+   "marketplace": false,
+   "price": "",
+   "status": "not-a-copy",
+   "notes": "A blogger review. Fine.",
+   "firstSeen": "2027-03-29T06:00:00Z",
+   "lastSeen": "2027-04-05T06:00:00Z",
+   "evidence": {
+    "sha256": "demo",
+    "at": "2027-04-05T06:00:00Z"
+   }
+  }
+ ],
+ "notices": {
+  "f00000000001": {
+   "contacts": {
+    "registrar": "",
+    "registrarAbuse": "",
+    "host": "",
+    "hostAbuse": ""
+   },
+   "advice": "This store runs on Shopify. Shopify takes intellectual property complaints through its own online form; search \"Shopify report intellectual property\" to find it, and paste in the notice below.",
+   "copyright": "Subject: Copyright infringement report: glowlab-outlet.example\n\nHello,\n\nI represent Glow Lab. The page below uses photos and descriptions of our product \"Vitamin C Serum\", first published on https://glowlab.example:\n\n  https://glowlab-outlet.example/products/vitamin-c-serum\n\nOur original work is at https://glowlab.example/products/vitamin-c-serum. The photo on the page above matches our product photo.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that the use described above is not authorised by the copyright owner, its agent or the law. The information in this notice is accurate, and under penalty of perjury, I am the owner, or authorised to act on behalf of the owner, of the copyright that is allegedly infringed.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]",
+   "trademark": "Subject: Trademark infringement report: glowlab-outlet.example\n\nHello,\n\nI represent Glow Lab. The page below uses the Glow Lab trademark (registration UK00003123456), used without permission to sell products that are not ours:\n\n  https://glowlab-outlet.example/products/vitamin-c-serum\n\nGlow Lab has not authorised this site to use its name. The page uses it in a way that is likely to make shoppers think the products come from us.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that this use of our trademark is not authorised by us, our agent or the law, and the information in this notice is accurate.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]"
+  },
+  "f00000000002": {
+   "contacts": {
+    "registrar": "Example Registrar Ltd",
+    "registrarAbuse": "abuse@registrar.example",
+    "host": "Example Hosting",
+    "hostAbuse": "abuse@hosting.example"
+   },
+   "advice": "This store runs on WooCommerce, which the store hosts itself. Send the notice to the hosting company below.",
+   "copyright": "Subject: Copyright infringement report: beautydealz.example\n\nHello,\n\nI represent Glow Lab. The page below uses photos and descriptions of our product \"Barrier Repair Cream\", first published on https://glowlab.example:\n\n  https://beautydealz.example/item/barrier-cream-ceramide\n\nOur original work is at https://glowlab.example/products/barrier-cream. The photo on the page above matches our product photo.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that the use described above is not authorised by the copyright owner, its agent or the law. The information in this notice is accurate, and under penalty of perjury, I am the owner, or authorised to act on behalf of the owner, of the copyright that is allegedly infringed.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]",
+   "trademark": "Subject: Trademark infringement report: beautydealz.example\n\nHello,\n\nI represent Glow Lab. The page below uses the Glow Lab trademark (registration UK00003123456), used without permission to sell products that are not ours:\n\n  https://beautydealz.example/item/barrier-cream-ceramide\n\nGlow Lab has not authorised this site to use its name. The page uses it in a way that is likely to make shoppers think the products come from us.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that this use of our trademark is not authorised by us, our agent or the law, and the information in this notice is accurate.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]"
+  },
+  "f00000000003": {
+   "contacts": {
+    "registrar": "Example Registrar Ltd",
+    "registrarAbuse": "abuse@registrar.example",
+    "host": "Example Hosting",
+    "hostAbuse": "abuse@hosting.example"
+   },
+   "advice": "",
+   "copyright": "Subject: Copyright infringement report: shop.rosydew.example\n\nHello,\n\nI represent Glow Lab. The page below uses photos and descriptions of our product \"Vitamin C Serum\", first published on https://glowlab.example:\n\n  https://shop.rosydew.example/mist\n\nOur original work is at https://glowlab.example/products/vitamin-c-serum. The page copies our wording.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that the use described above is not authorised by the copyright owner, its agent or the law. The information in this notice is accurate, and under penalty of perjury, I am the owner, or authorised to act on behalf of the owner, of the copyright that is allegedly infringed.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]",
+   "trademark": "Subject: Trademark infringement report: shop.rosydew.example\n\nHello,\n\nI represent Glow Lab. The page below uses the Glow Lab trademark (registration UK00003123456), used without permission to sell products that are not ours:\n\n  https://shop.rosydew.example/mist\n\nGlow Lab has not authorised this site to use its name. The page uses it in a way that is likely to make shoppers think the products come from us.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that this use of our trademark is not authorised by us, our agent or the law, and the information in this notice is accurate.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]"
+  },
+  "f00000000004": {
+   "contacts": {
+    "registrar": "",
+    "registrarAbuse": "",
+    "host": "",
+    "hostAbuse": ""
+   },
+   "advice": "This is a marketplace listing. Marketplaces take reports through their own forms for rights owners.",
+   "copyright": "Subject: Copyright infringement report: marketplace.example\n\nHello,\n\nI represent Glow Lab. The page below uses photos and descriptions of our product \"Vitamin C Serum\", first published on https://glowlab.example:\n\n  https://marketplace.example/listing/88213\n\nOur original work is at https://glowlab.example/products/vitamin-c-serum. The page copies our wording.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that the use described above is not authorised by the copyright owner, its agent or the law. The information in this notice is accurate, and under penalty of perjury, I am the owner, or authorised to act on behalf of the owner, of the copyright that is allegedly infringed.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]",
+   "trademark": "Subject: Trademark infringement report: marketplace.example\n\nHello,\n\nI represent Glow Lab. The page below uses the Glow Lab trademark (registration UK00003123456), used without permission to sell products that are not ours:\n\n  https://marketplace.example/listing/88213\n\nGlow Lab has not authorised this site to use its name. The page uses it in a way that is likely to make shoppers think the products come from us.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that this use of our trademark is not authorised by us, our agent or the law, and the information in this notice is accurate.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]"
+  },
+  "f00000000005": {
+   "contacts": {
+    "registrar": "",
+    "registrarAbuse": "",
+    "host": "",
+    "hostAbuse": ""
+   },
+   "advice": "",
+   "copyright": "Subject: Copyright infringement report: myskincarediary.example\n\nHello,\n\nI represent Glow Lab. The page below uses photos and descriptions of our product \"Vitamin C Serum\", first published on https://glowlab.example:\n\n  https://myskincarediary.example/2027/03/glow-lab-review\n\nOur original work is at https://glowlab.example/products/vitamin-c-serum. The page copies our wording.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that the use described above is not authorised by the copyright owner, its agent or the law. The information in this notice is accurate, and under penalty of perjury, I am the owner, or authorised to act on behalf of the owner, of the copyright that is allegedly infringed.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]",
+   "trademark": "Subject: Trademark infringement report: myskincarediary.example\n\nHello,\n\nI represent Glow Lab. The page below uses the Glow Lab trademark (registration UK00003123456), used without permission to sell products that are not ours:\n\n  https://myskincarediary.example/2027/03/glow-lab-review\n\nGlow Lab has not authorised this site to use its name. The page uses it in a way that is likely to make shoppers think the products come from us.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that this use of our trademark is not authorised by us, our agent or the law, and the information in this notice is accurate.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]"
+  },
+  "default": {
+   "contacts": {
+    "registrar": "",
+    "registrarAbuse": "",
+    "host": "",
+    "hostAbuse": ""
+   },
+   "advice": "This store runs on Shopify. Shopify takes intellectual property complaints through its own online form; search \"Shopify report intellectual property\" to find it, and paste in the notice below.",
+   "copyright": "Subject: Copyright infringement report: glowlab-outlet.example\n\nHello,\n\nI represent Glow Lab. The page below uses photos and descriptions of our product \"Vitamin C Serum\", first published on https://glowlab.example:\n\n  https://glowlab-outlet.example/products/vitamin-c-serum\n\nOur original work is at https://glowlab.example/products/vitamin-c-serum. The photo on the page above matches our product photo.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that the use described above is not authorised by the copyright owner, its agent or the law. The information in this notice is accurate, and under penalty of perjury, I am the owner, or authorised to act on behalf of the owner, of the copyright that is allegedly infringed.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]",
+   "trademark": "Subject: Trademark infringement report: glowlab-outlet.example\n\nHello,\n\nI represent Glow Lab. The page below uses the Glow Lab trademark (registration UK00003123456), used without permission to sell products that are not ours:\n\n  https://glowlab-outlet.example/products/vitamin-c-serum\n\nGlow Lab has not authorised this site to use its name. The page uses it in a way that is likely to make shoppers think the products come from us.\n\nPlease remove or disable access to this material.\n\nI have a good faith belief that this use of our trademark is not authorised by us, our agent or the law, and the information in this notice is accurate.\n\nPriya Shah\nGlow Lab\nlegal@glowlab.example\n12 Mill Street, Leeds LS1 4AB\n[Your phone number]\n\n[Your signature]"
+  }
+ },
+ "scans": [
+  {
+   "startedAt": "2027-04-05T06:00:00Z",
+   "by": "schedule",
+   "searches": 11,
+   "pagesChecked": 38,
+   "found": 5,
+   "newLikely": 1,
+   "errors": []
+  },
+  {
+   "startedAt": "2027-03-29T06:00:00Z",
+   "by": "schedule",
+   "searches": 11,
+   "pagesChecked": 35,
+   "found": 4,
+   "newLikely": 1,
+   "errors": []
+  }
+ ],
+ "scanning": null,
+ "settings": {
+  "service": "brave",
+  "keySet": true,
+  "keyFromServer": false,
+  "alertUrl": "",
+  "schedule": "weekly",
+  "monthlySearches": 200,
+  "searchesLeft": 178
+ },
+ "photos": true,
+ "setup": {
+  "passwordSet": false
+ }
+}

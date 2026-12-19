@@ -1,0 +1,36 @@
+name: Something's broken
+description: Ferret isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Brand and products
+        - Searching
+        - Reading pages
+        - Photo matching
+        - Look-alike domains
+        - Takedown notices
+        - Scans and alerts
+        - Running it on a server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say what you scanned, what Ferret found or missed, and what you expected. Never paste your search API key. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on Render, Node 22 and ffmpeg on a VPS

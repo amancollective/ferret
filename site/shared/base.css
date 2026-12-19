@@ -1,0 +1,28 @@
+@font-face { font-family: 'Familjen Grotesk'; src: url('../fonts/familjen-grotesk.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('../fonts/jetbrains-mono-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+:root { --bg: #0B2239; --card: #102C47; --soft: #15365A; --line: #1C3A58; --ink: #F4F1E8; --body: #B4C0CC; --mute: #93A3B3; --lamp: #FFC93C; --lamp-h: #FFD666; --clear: #6EDDA6; --flag: #FF8A7A; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 'Familjen Grotesk', system-ui, sans-serif; }
+h1, h2, h3 { margin: 0 0 8px; line-height: 1.15; font-weight: 700; letter-spacing: -.01em; }
+h1 { font-size: 30px; } h2 { font-size: 20px; } h3 { font-size: 17px; }
+p { margin: 0 0 10px; }
+a { color: var(--lamp); text-underline-offset: 3px; }
+.mono, code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .86em; }
+.quiet { color: var(--body); }
+.mute { color: var(--mute); font-size: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.btn { font: inherit; font-weight: 700; color: var(--ink); background: transparent; border: 1px solid #2E5378; border-radius: 10px; padding: 8px 15px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.btn:hover { border-color: var(--lamp); }
+.btn.primary { background: var(--lamp); border-color: var(--lamp); color: #0B2239; }
+.btn.primary:hover { background: var(--lamp-h); }
+.btn.small { padding: 4px 11px; font-size: 14px; }
+.btn:disabled { opacity: .55; cursor: default; }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 2px; }
+input, textarea, select { font: inherit; color: var(--ink); background: #0D2640; border: 1px solid #2E5378; border-radius: 10px; padding: 8px 11px; width: 100%; }
+textarea { resize: vertical; }
+input:focus, textarea:focus, select:focus { border-color: var(--lamp); outline: none; }
+label { display: grid; gap: 5px; font-weight: 700; }
+.hint { font-weight: 400; color: var(--mute); font-size: 14px; }
+.error { color: var(--flag); }
+.toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-weight: 700; z-index: 10; max-width: 90vw; }
